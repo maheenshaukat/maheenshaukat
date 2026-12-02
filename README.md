@@ -28,4 +28,4 @@ Developing computational research skills in semiconductor materials, beginning w
 My goal is to connect experimental materials development, physicochemical characterization and computational modelling to investigate structure–property relationships and engineer functional materials for applications in advanced materials, semiconductors and photonics.
 
 ### Connect
-- [LinkedIn](www.linkedin.com/in/maheen-s-23849926b)
+-[LinkedIn](https://www.linkedin.com/in/maheen-s-23849926b/)
